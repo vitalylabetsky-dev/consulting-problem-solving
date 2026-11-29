@@ -4,15 +4,24 @@ An agent skill for turning a business question into a decision, with evidence th
 
 ## Get started in Codex
 
-From the root of the project where you want to use the skill:
+For personal use across projects, install the skill in your Codex skills directory:
 
 ```sh
-mkdir -p .agents/skills
+mkdir -p ~/.agents/skills
 git clone https://github.com/vitalylabetsky-dev/consulting-problem-solving.git \
+  ~/.agents/skills/consulting-problem-solving
+```
+
+To share a pinned version with teammates, add it as a submodule from the root of the Git project that uses it:
+
+```sh
+git submodule add https://github.com/vitalylabetsky-dev/consulting-problem-solving.git \
   .agents/skills/consulting-problem-solving
 ```
 
-Start Codex in that project and mention `$consulting-problem-solving` in your prompt. To use the skill across projects, clone it under `~/.agents/skills/consulting-problem-solving` instead. If you already have a clone, add a symlink to the skill directory. See the [Codex skills documentation](https://developers.openai.com/codex/skills) for discovery and invocation.
+Commit both `.gitmodules` and the submodule entry. Teammates can clone the project with `--recurse-submodules` or run `git submodule update --init` from an existing checkout.
+
+Start Codex in the project and mention `$consulting-problem-solving` in your prompt. See the [Codex skills documentation](https://developers.openai.com/codex/skills) for discovery and invocation.
 
 For another agent, use its skill discovery mechanism or ask it to read [SKILL.md](SKILL.md) and the references that match the task. Keep the `references/` directory next to the skill. The skill consists of Markdown instructions. The host supplies research, workbook, and rendering capabilities.
 
