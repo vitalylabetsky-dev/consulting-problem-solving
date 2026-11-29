@@ -103,7 +103,7 @@ The problem isn't density — it's lack of structure. A slide with 8 short items
 
 ## Content Distillation Process
 
-Distill the reviewed storyline and supporting evidence into slide-ready form. Use Steps 6–7 in a full engagement or the supplied inputs for a stand-alone deck.
+Distill the reviewed storyline and supporting evidence into slide-ready form. Use the [source material for the request](08-communicate.md#source-material).
 
 ### The Process
 
@@ -175,10 +175,10 @@ When a framework slide has multiple blocks and subsequent slides detail each, us
 
 ## Building the Storyline
 
-1. Select playbook and assemble slide sequence per `08-communicate.md` (Assembly Order + Q3-Q6 choices)
+1. Choose the playbook that fits the audience and decision. Build the sequence from the brief's slide count and section requirements, using the [shared assembly order](08-communicate.md#assembly-order) for choices left open.
 2. **Narrative-first test**: Read just the headlines — they should tell the complete story as a logical argument. If any headline only works because of a number, rewrite it to lead with the insight
 3. **Number placement pass**: Only after the narrative is locked, decide where a specific number would strengthen a point. Most slides should work without any numbers
-4. **Content distillation pass**: For each slide, distill source material from Steps 6-7 into the appropriate structured format. Strip all connective prose. Apply the wall-of-text test
+4. **Content distillation pass**: Build each slide from the selected source material. Keep the evidence locator and any condition that changes the takeaway. Apply the wall-of-text test.
 
 ---
 

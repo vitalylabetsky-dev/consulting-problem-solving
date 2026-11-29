@@ -3,8 +3,8 @@
 Package all the work into a compelling deliverable. The best analysis is worthless if it isn't communicated clearly.
 
 This step has two tracks with **different content rules**:
-- **Slides** *(default)*: Distilled, one-message-per-slide. Read `08-slides-content.md` for content rules. This skill produces the **slide content** — the approved slide content is then handed off to a builder skill (html-slide-deck-editor, pptx, etc.) for visual rendering.
-- **Vertical**: Narrative prose, section depth, longer evidence chains. Read `08-vertical-content.md` for content rules. This skill produces the **approved content** — a builder skill (docx, etc.) handles formatting and styling downstream.
+- **Slides** *(default)*: Distilled content with one takeaway per slide. Use the [slide rules](08-slides-content.md).
+- **Vertical**: Narrative prose with room for longer evidence chains. Use the [report rules](08-vertical-content.md).
 
 Use the format requested or suggested by the brief. Ask only if slides versus a written report would materially change the answer. Read the content rules for that track.
 
@@ -28,6 +28,8 @@ Instead of "Situation" -> describe the actual context. Instead of "Complication"
 
 ## Assembly Order
 
+Follow the brief's required sections, exclusions, and length. Use this order for choices the brief leaves open.
+
 ```
 1. Title slide or document title
 2. Executive summary when length or audience warrants it
@@ -38,7 +40,7 @@ Instead of "Situation" -> describe the actual context. Instead of "Complication"
 
 ### Frontmatter for the vertical document in Full mode
 
-Save the vertical content as `08-vertical-content.md`. For slides, follow the [slide-content format](08-slide-content-format.md) and keep sourcing in its Source fields.
+Save the vertical content as `08-vertical-content.md`. Include upstream references only when their targets exist. For slides, follow the [slide-content format](08-slide-content-format.md) and keep sourcing in its Source fields.
 
 ```yaml
 ---
@@ -149,16 +151,20 @@ Title page -> [Exec summary] -> [Context] -> Approach Overview -> Phase 1 (detai
 
 ## Context & Objectives (when selected)
 
-1. Why we're here (triggering event), 2. What was asked (question/scope), 3. How we approached it (1-2 sentences), 4. What success looks like (from Step 1).
+Use the brief or the agreed problem definition to describe the triggering event, decision and scope, approach, and success criteria. State any material boundary the source leaves open.
 
 ---
+
+## Source material
+
+In a full engagement, use the agreed problem definition, findings, synthesis, and recommendations that are available. For a stand-alone draft, use the supplied brief and evidence directly. If the inputs leave a material claim unsupported, qualify or omit it and identify the verification needed. Cite source locators and retain conditions that could change the decision.
 
 ## Build and review the content
 
 1. Outline the storyline as a sequence of headlines or section takeaways. Check that they tell the whole argument when read in order.
 2. Challenge the storyline using [evidence and quality review](evidence-and-review.md). Surface claims that lack support, contradictory metrics, and material caveats. In Full mode, agree on changes to the recommendation or agreed assumptions at the review milestone.
 3. Draft `08-slide-content.md` using the [slide rules](08-slides-content.md) and [format](08-slide-content-format.md), or draft `08-vertical-content.md` using the [report rules](08-vertical-content.md). Keep decisive conditions, the evidence locators, and the requested action in the narrative.
-4. Reconcile figures against the working analysis and review the content with the user at the cadence agreed for Full mode. In Focused mode, deliver the requested content directly after checking it. Mark what remains unverified.
+4. Reconcile figures against the source material and any working model. Review the content with the user at the cadence agreed for Full mode. In Focused mode, deliver the requested content directly after checking it. Mark what remains unverified.
 
 ---
 

@@ -161,12 +161,10 @@ Same principle as slides — every section must make sense without numbers. Numb
 
 ## Building the Section Outline
 
-1. Select playbook matching Q1 choice (see `08-communicate.md` narrative playbooks — use the **section outline** variant)
-2. Fill section headings using Steps 1-7 content
-3. Include/exclude sections per Q3, Q4, Q6
-4. Fit to scope from Q5 (page count is a softer constraint for documents — content depth matters more than page count)
-5. **Argument flow test**: Read just the section headings (H1 and H2). They should tell a coherent story. If a heading is vague ("Additional Considerations"), sharpen it or cut the section.
-6. **Evidence mapping**: For each section, note the 2-3 key data points from Step 5 that will appear. This prevents data dumps — you know in advance which numbers are earning their place.
+1. Choose the [section-outline playbook](08-communicate.md#narrative-structure-playbooks) that fits the audience and decision.
+2. Build the outline from the brief's required sections, exclusions, and length. Apply the [shared assembly order](08-communicate.md#assembly-order) where the brief leaves a choice open.
+3. **Argument flow test**: Read just the section headings (H1 and H2). They should tell a coherent story. If a heading is vague ("Additional Considerations"), sharpen it or cut the section.
+4. **Evidence mapping**: Identify the findings or evidence from the [source material for the request](08-communicate.md#source-material) that support each section. Record their locators and keep material caveats alongside the claims they qualify.
 
 ---
 
