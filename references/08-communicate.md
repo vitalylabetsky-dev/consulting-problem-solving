@@ -40,7 +40,7 @@ Follow the brief's required sections, exclusions, and length. Use this order for
 
 ### Frontmatter for the vertical document in Full mode
 
-Save the vertical content as `08-vertical-content.md`. Include upstream references only when their targets exist. For slides, follow the [slide-content format](08-slide-content-format.md) and keep sourcing in its Source fields.
+Save the vertical content as `08-vertical-content.md`. Include upstream references only when their targets exist. For slides, record upstream references in the [slide file header](08-slide-content-format.md#file-structure) and keep evidence citations in each slide's Source field.
 
 ```yaml
 ---

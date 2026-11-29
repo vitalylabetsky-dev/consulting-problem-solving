@@ -33,6 +33,8 @@ The format captures the approved storyline in a structured, builder-readable fil
 # Slide Content Specification
 <!-- Generated: {date} -->
 <!-- Engagement: {client}/{project} -->
+<!-- Addresses: 01-problem-definition.md#kq -->
+<!-- Presents: 07-recommendations.md#rec-core, 06-synthesis.md#ans -->
 <!-- SINGLE SOURCE OF TRUTH — deck builder uses this verbatim -->
 
 ---
@@ -50,6 +52,8 @@ The format captures the approved storyline in a structured, builder-readable fil
 ## Slide {N+1} — {Short Label}
 ...
 ```
+
+In Full mode, use `Addresses` to link to the decision question and `Presents` to list the upstream recommendations or synthesis the deck presents. Use the actual entity anchors and include only targets that exist. Omit unused comments, including on stand-alone decks with no upstream files. These file-level comments are handoff metadata and stay out of the rendered slides. Cite the evidence for individual claims in the slide's Source field.
 
 ---
 
