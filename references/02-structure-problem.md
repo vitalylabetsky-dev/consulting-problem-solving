@@ -12,7 +12,7 @@ Decompose the key question into a MECE set of sub-issues. The output is an issue
 
 **Mutually Exclusive**: No overlap between branches. **Collectively Exhaustive**: No gaps.
 
-Test: "If I answered every leaf node, would I have a complete answer to the key question?" (CE) and "Could any data point belong to more than one branch?" (ME).
+Test whether answering every leaf resolves the key question and whether sibling branches ask distinct questions. One source can inform several branches. When quantifying contributions, assign each effect once or show interaction effects explicitly.
 
 ## Common Frameworks
 
@@ -59,7 +59,7 @@ Start from key question → 2-4 Level 1 branches → recurse → stop when branc
 
 ## Hypothesis Generation
 
-For each major branch, form a hypothesis that is **specific**, **testable**, and **actionable**. Present to the user — they often have stronger hypotheses from domain knowledge.
+For each major branch, form a specific hypothesis. Identify the evidence that could overturn it and what would change in the decision if it fails.
 
 ## Output Template
 

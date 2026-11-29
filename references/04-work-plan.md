@@ -12,17 +12,17 @@ Translate priorities into concrete analyses with clear outputs. This defines wha
 
 ## Deliverable: Work Plan Spreadsheet (.xlsx)
 
-Use the xlsx skill. Structure:
+Use the host's spreadsheet tool when available. If it is unavailable, structure the plan as equivalent Markdown or CSV tables.
 
 **Tab 1 — Summary**: Project name, key question, date, workstream overview table (name, # analyses, effort, milestone), timeline if specified.
 
-**Tab 2 — Detailed Analysis Plan**: Columns: ID (WS1-A1 format), Workstream, Analysis Name, Question to Answer, Approach, Data Needed, Data Source, Data Status (Available/Needed/Gap), Output Format, Hypothesis, Priority, Dependencies, Status.
+**Tab 2 — Detailed Analysis Plan**: Columns: ID (WS1-A1 format), Workstream, Analysis Name, Question to Answer, Approach, Data Needed, Data Source, Data Status (Available/Needed/Gap), Output Format, Hypothesis, Decision Rule, Owner, Priority, Dependencies, Status.
 
 **Tab 3 — Data Inventory** (when applicable): Data Item, Source, Status (Have/Need/Unavailable), Format, Notes, Workaround if unavailable.
 
 ### Analysis Definition
 
-Each analysis answers one specific question. Define: Workstream, Analysis name, Question, Approach, Data needed, Data source, Output, Hypothesis, Priority.
+Each analysis answers one specific question. Define its hypothesis, input, method, decision threshold or interpretation rule, owner, and output. For critical data gaps, include a proxy or a condition under which the analysis remains inconclusive.
 
 ### Sequencing
 

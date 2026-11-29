@@ -11,7 +11,7 @@ The synthesis told us what's happening and why. Now tell the stakeholder what to
 5. "Budget and timeline for implementation?"
 6. "Past initiatives or attempts to learn from?"
 
-If the partner has a clear strategic preference, lead with it.
+Treat the user's strategic preference as context. Evaluate it against the same criteria as other credible options and surface any evidence that would change the choice.
 
 ## Deliverable: Recommendation Brief (.md)
 
@@ -39,11 +39,11 @@ Core Recommendation (the big move)
 Each phase should deliver value independently.
 
 ### Quantifying Impact
-For each: financial impact (range), effort required, payback period, confidence level.
+Estimate impact, effort, and payback where the data and decision warrant it. Name the baseline, distinguish modeled outcomes from actuals, and show the main driver and the switch point when it can be calculated. Follow the [evidence and scenario rules](evidence-and-review.md#test-the-decision-under-uncertainty).
 
 ## Presenting Options
 
-Before finalizing, present 2-3 strategic directions with trade-offs:
+Compare feasible directions against the same criteria. Include the status quo, a deferral, or a pilot when it is a real choice. Explain why the leading option wins and what would make another option preferable.
 
 **Option A: [Name]** — What it involves, Pros, Cons, Expected impact
 **Option B: [Name]** — What it involves, Pros, Cons, Expected impact
@@ -155,7 +155,7 @@ After the full recommendation brief, include a pre-distilled summary optimized f
 
 ## REVIEW Phase
 
-Present options and let user choose. After selection, present full brief (including slide-ready summary). Validate feasibility, co-develop phasing, validate impact estimates, anticipate objections together, confirm core recommendation. **Do not proceed to Step 8 until explicitly approved.**
+In Full mode, agree on the direction at the designated review milestone. Present the brief with owners, timing, feasibility, and key risks. **Do not proceed to Step 8 until the relevant milestone is approved.** In Focused mode, recommend a direction and state any choice or verification that remains with the user.
 
 ## Pitfalls
 

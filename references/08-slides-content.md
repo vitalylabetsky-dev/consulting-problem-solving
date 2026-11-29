@@ -1,6 +1,6 @@
 # Step 8 — Slides Track: Content Rules
 
-Content rules for building slide decks. Read this file after Gate 2 (sceptical review passed), before distilling the content spec (Gate 2b).
+Use these rules to distill a reviewed storyline into slide-ready content.
 
 The core principle: **no undifferentiated walls of text.** Slides can be dense when the content demands it — detailed roadmaps, comparison tables, framework breakdowns. But every piece of text on a slide must be structured, scannable, and earn its place. If content reads like prose paragraphs, it belongs in the vertical track.
 
@@ -103,11 +103,11 @@ The problem isn't density — it's lack of structure. A slide with 8 short items
 
 ## Content Distillation Process
 
-Between the approved storyline (Gate 1) and the HTML build (Gate 4), distill all content from Steps 6-7 into slide-ready form. This is a discrete step — do not skip it.
+Distill the reviewed storyline and supporting evidence into slide-ready form. Use Steps 6–7 in a full engagement or the supplied inputs for a stand-alone deck.
 
 ### The Process
 
-1. **For each slide in the headline sequence**, identify the source material from Steps 6-7.
+1. **For each slide in the headline sequence**, identify the evidence and source locator.
 2. **Identify the slide's role** (argument, comparison, roadmap, framework, deep-dive) — this determines which content rules apply and signals the builder's visualization choice.
 3. **Strip all connective prose**: Remove "Based on our analysis...", "This suggests that...", "It is worth noting...", "As discussed in...". Start with the point.
 4. **Structure the content** for the chosen slide type: bullets for argument slides, table/matrix for comparisons, spatial layout for roadmaps/frameworks.
@@ -115,7 +115,7 @@ Between the approved storyline (Gate 1) and the HTML build (Gate 4), distill all
 
 ### What Gets Cut
 
-- Hedging language ("it appears that", "potentially", "it could be argued")
+- Empty hedging ("it could be argued"). Preserve uncertainty that changes what the audience should do.
 - Setup sentences ("In order to understand X, we first need to...")
 - Redundant evidence (keep the strongest data point, cut the rest)
 - Qualifiers that don't change the point ("in most cases", "generally speaking")
@@ -153,7 +153,7 @@ Adapts to narrative structure but **never uses framework labels**:
 - **Emphasis, not backbone**: Good: "Adoption is accelerating — enterprise deployments tripled last year." Bad: "Enterprise AI deployments reached 14,200 in 2024, up from 4,700 in 2023."
 - **No data dumps**: If a slide has more than 2-3 numbers, question whether each one is pulling its weight.
 
-Data integrity rules (freshness, cross-checking, fewer-is-better) are enforced at Step 5 — see `05-analyze.md` Data Quality and Consistency. The Sceptical Review Subagent (Gate 2) will catch anything that slips through.
+Check that material figures trace to the model or source and reconcile with the executive summary and appendix. See [evidence and quality review](evidence-and-review.md).
 
 ---
 
@@ -193,7 +193,7 @@ When a framework slide has multiple blocks and subsequent slides detail each, us
 
 ---
 
-## Saving the Content Spec (Gate 2b)
+## Saving the slide content
 
 After content distillation is complete, save the distilled content as a **slide content file**. This file becomes the single source of truth for all deck generation.
 
@@ -202,8 +202,7 @@ After content distillation is complete, save the distilled content as a **slide 
 1. **Distill all slides** using the process above — every slide should have its action title, content fields, and layout choice finalized.
 2. **Read the format definition**: `references/08-slide-content-format.md` — this defines the exact schema, field names, primitive mapping, and rules.
 3. **Write the spec file** to `{engagement_folder}/08-slide-content.md` following the format definition exactly.
-4. **Present the spec to the user** for review. Walk through each slide's content. The user approves, requests changes, or rejects.
-5. **Revise until explicit approval.** The approved spec is the final output of this skill for the slides track.
+4. **Review the content** at the agreed milestone in Full mode. In Focused mode, return the checked spec and flag unresolved claims.
 
 ### What the Spec Captures
 

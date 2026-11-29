@@ -33,6 +33,8 @@ For each branch, assess:
 
 **Deprioritize signals**: Small magnitude, already well-understood, outside scope, intractable data/influence.
 
+If uncertainty could flip the decision, preserve it even when the analysis is difficult. Time-box a proxy, seek access, or define a decision condition. Break ties by testing cheap, decision-changing questions before committing to heavier work.
+
 ## Output Template
 
 ```markdown

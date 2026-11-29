@@ -4,7 +4,7 @@ The single most important step. A well-defined problem is half-solved. Produce a
 
 ## INPUT Phase
 
-Ask the user before writing anything:
+Use the brief and ask about material gaps:
 1. "What's the situation? Walk me through what's happening."
 2. "What would success look like?"
 3. "What's in scope and out of scope?"
@@ -32,7 +32,7 @@ The key question always implies a decision or action. Push toward "What should w
 
 ### Scoping Discipline
 
-Be explicit about: time horizon, geography, business scope, decision scope. If the user hasn't specified, do NOT assume — ask directly with options.
+Define the decision owner, decision date, time horizon, geography, and business scope. Ask about missing boundaries that could change the answer. In Focused mode, state a working boundary when the brief allows a useful draft.
 
 ### Template
 
@@ -51,7 +51,7 @@ Be explicit about: time horizon, geography, business scope, decision scope. If t
 - **Time horizon**: [timeframe]
 
 ## Success Criteria
-[Specific, measurable where possible]
+[Measure, baseline, threshold, and time horizon where known. Distinguish requirements from preferences.]
 
 ## Constraints
 [Budget, timeline, data, political, regulatory]
@@ -97,5 +97,5 @@ Present the draft and ask for explicit review on: Key Question framing, Scope, S
 
 - **Too broad**: "How do we grow?" — push for specifics, let user decide which
 - **Solution-first**: "Should we build a new app?" — back up to the problem
-- **Assuming scope without asking**: Never fill in scope, time horizon, or geography without asking
+- **Hidden boundaries**: State the scope, time horizon, and geography that support the answer
 - **Rushing past user input**: Extra time on framing saves enormous effort downstream

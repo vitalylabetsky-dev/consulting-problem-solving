@@ -21,11 +21,12 @@ Contains: The answer (1-2 sentences), Supporting logic (3-5 insights), Evidence 
 1. **Lay out all findings** together. Look for patterns, reinforcement, contradictions, overall story.
 2. **Build the "so what?" chain**: Finding A + B → Insight 1; Insight 1 + 2 → Answer to Key Question.
 3. **Stress-test the answer**: Completeness, evidence strength, counterarguments, actionability.
+4. **State where the answer changes**: Describe the assumption, evidence, or threshold that would reverse it. Distinguish independent corroboration from several findings drawn from the same source.
 
 ### Synthesis Patterns
 
 - **Convergent**: Multiple independent findings point to same conclusion (strongest case)
-- **Tension**: Findings point different directions; synthesis resolves the tension
+- **Tension**: Check whether differing definitions, populations, or periods explain the conflicting findings. If the tension remains, carry it forward and qualify the answer.
 - **Sequencing**: Findings suggest time-ordered actions rather than single answer
 - **Conditional**: Answer depends on unresolved uncertainty
 

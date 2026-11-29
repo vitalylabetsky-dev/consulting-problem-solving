@@ -1,6 +1,6 @@
 # Step 5: Conduct Analyses
 
-Execute the analyses from the work plan, test hypotheses, and build an evidence base. This step has the most back-and-forth — the user validates assumptions before each analysis and reviews results as they emerge.
+Execute analyses, test hypotheses, and build an evidence base. In Full mode, review the assumptions that matter and arrange checkpoints by workstream or batch.
 
 ## INPUT Phase (per analysis or batch)
 
@@ -9,7 +9,7 @@ Execute the analyses from the work plan, test hypotheses, and build an evidence 
 3. "Data gap: I don't have [X]. Use [proxy], or can you provide it?"
 4. "Methodology: I'll approach this by [method]. Concerns?"
 
-Do not proceed with an analysis if the user flags an assumption as unreasonable.
+When the user rejects an assumption, revise the analysis around an acceptable input or present the conclusion as unresolved.
 
 ## Deliverables
 
@@ -18,14 +18,18 @@ Do not proceed with an analysis if the user flags an assumption as unreasonable.
 
 ## Execution Per Analysis
 
-1. State the question, 2. Execute the analysis, 3. Apply "so what?" test, 4. Assess hypothesis (confirmed/partially/disproven), 5. Identify follow-up questions.
+1. State the question and what evidence could overturn the hypothesis.
+2. Run the analysis and keep the transformation or formula reproducible.
+3. Explain the implication for the decision.
+4. Assess the hypothesis as confirmed, partially confirmed, disproven, or inconclusive.
+5. Identify the smallest follow-up that could change the answer.
 
 ### Data Handling
 
-**With user data**: Use xlsx skill, create clean workbook, document assumptions and transformations.
-**Without data**: Do NOT silently estimate. For each assumption, present a suggested value with reasoning. Provide sensitivity ranges. Cite public sources. Ask if user has better internal data.
+**With user data**: Record the source file, version, and range. Preserve raw inputs, use live formulas when building a workbook, and document exclusions and transformations.
+**Without data**: State what is unknown and whether a proxy is adequate. Explain the rationale and plausible range for each proposed assumption. Use a conditional result when the decision depends on an unresolved gap.
 
-**Source tracking (mandatory)**: For every data point used in analysis, record the source (e.g., "Company 10-K, FY2024", "Bureau of Labor Statistics", "Management estimates", "Team analysis"). Include a `sources` column in the analysis workbook's assumptions tab. These sources will be carried through to Steps 6-8 and displayed on every final deliverable page/slide that quotes numbers.
+**Source tracking**: Apply the [evidence rules](evidence-and-review.md). Identify material inputs by source and locator. Cite derived figures by formula or workbook cell and trace them to their inputs. Carry these references into the synthesis and final deliverable.
 
 ### Data Quality and Consistency
 
@@ -60,7 +64,7 @@ Curate data ruthlessly — only numbers that earn their place should survive to 
 **Key Finding**: [What we learned]
 **Supporting Evidence**: [Data points, workbook references]
 **So What?**: [Meaning for key question]
-**Hypothesis Status**: [Confirmed / Partially confirmed / Disproven]
+**Hypothesis Status**: [Confirmed / Partially confirmed / Disproven / Inconclusive]
 
 ## Emerging Themes
 [Patterns across analyses — feed into Step 6]
@@ -91,7 +95,7 @@ findings:
 hypothesis_status:
   - anchor: "05-analysis-findings.md#hs-[slug]"
     hypothesis: "01-problem-definition.md#hyp-[slug]"
-    status: confirmed  # confirmed | disproven | partially_confirmed
+    status: confirmed  # confirmed | disproven | partially_confirmed | inconclusive
     evidence: "05-analysis-findings.md#f-1"
     note: "[Brief explanation]"
 ---
@@ -112,5 +116,5 @@ Present findings as they emerge. Check against user's experience, surface hypoth
 - **Analysis without "so what?"**: A chart without insight is decoration
 - **False precision**: Round appropriately
 - **Confirmation bias**: If analysis disproves your hypothesis, that's valuable — don't bury it
-- **Silent assumptions**: Never estimate without asking the user first
+- **Silent assumptions**: Label assumptions and show whether the recommendation depends on them
 - **Not re-presenting after corrections**: Always show the updated version

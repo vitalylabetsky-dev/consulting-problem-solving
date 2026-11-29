@@ -6,7 +6,7 @@ This file defines the format for `08-slide-content.md` — the engagement-specif
 
 ## Purpose
 
-The slide content captures the output of content distillation (Gate 2b) in a structured, builder-readable format. It separates **what to say** (this spec) from **how it looks** (visual style, theme, colors, visualization choices — handled by the deck builder at Gate 3).
+The format captures the approved storyline in a structured, builder-readable file. It supplies the content. The deck builder handles visual style, theme, colors, and visualization choices.
 
 **Key invariant:** Regenerating a deck from the same spec file produces identical content. Only visual treatment changes.
 
@@ -223,7 +223,7 @@ The slide content captures the output of content distillation (Gate 2b) in a str
 6. **No framework labels as titles** — "Situation", "Complication", "Resolution" never appear
 7. **Multi-col and metric-row specify count** — `multi-col (3)`, `metric-row (4)`
 8. **Body Text format** — plain text for paragraphs, `(bullets):` suffix with `- ` prefixed items for bullet lists
-9. **Source is optional** — include on any slide with quantitative claims; omit on cover, divider, closing slides
+9. **Source is required for material quantitative claims** — cite the source or calculation and omit only when the slide has no such claims
 10. **Data values inline** — numbers, percentages, and trends are embedded naturally in point text, no rendering hints (the builder decides bar vs. donut vs. progress)
 11. **Point sub-points are optional** — `Point 1` can be a single line or have indented sub-points for detail
 

@@ -1,6 +1,6 @@
 # Step 8 — Vertical Track: Content Rules
 
-Content rules for building vertical documents (.docx). Read this file after Gate 2 (sceptical review passed), before generating the document.
+Use these rules to draft the content of a vertical report or memo in Markdown, including content intended for later rendering in Word.
 
 The core principle: **a document can breathe.** Unlike slides, you have space for argument, evidence, and nuance. Use that space well — tight prose, not bloat. Every paragraph earns its place, every section advances the argument.
 
@@ -8,7 +8,7 @@ The core principle: **a document can breathe.** Unlike slides, you have space fo
 
 ## Section Heading Rule
 
-The user chooses one of two styles at Gate 1 (or you ask if not yet decided):
+Follow the user's preferred heading style. Default to action headings when the brief leaves the choice open.
 
 ### Option A: Action Headings (Recommended)
 Section headings are **complete sentences stating the key message** — same principle as slide action titles, but adapted for documents.

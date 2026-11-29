@@ -1,152 +1,57 @@
 ---
 name: consulting-problem-solving
-description: "**Consulting Problem Solving Framework**: An interactive, user-led approach to solving complex business and organizational problems using structured consulting methodology. You act as a consulting associate; the user acts as the consulting partner who drives decisions. Walks through problem definition, MECE structuring, prioritization, work planning, analysis, synthesis, recommendations, and communication — with the user providing input, making choices, and reviewing deliverables at every step before moving forward. Produces deliverables at each stage — markdown working docs, spreadsheets for data analysis, and final slide content (.md) or approved content for a vertical document. This skill owns content and structure only — visual rendering, styling, and deck/document generation are handled by downstream builder skills. All final prose is polished using an integrated Strunk & White writing style guide. Use this skill whenever the user mentions: strategy consulting, problem solving framework, issue tree, MECE, hypothesis-driven, pyramid principle, 80/20 analysis, root cause analysis, business case analysis, strategic recommendation, case interview prep, structured thinking, or any request to systematically break down and solve a complex problem. Also trigger when someone says things like 'help me think through this problem', 'I need a structured approach to X', 'how would a consultant approach this', or 'analyze this business situation'. Trigger when the request clearly calls for structured analytical problem solving with deliverables."
+description: Structure complex business decisions, build issue trees and work plans, test hypotheses, compare strategic options, and write evidence-backed recommendations. Use for strategy, market entry, commercial due diligence, feasibility studies, business cases, consulting proposals, or review of existing reports and slide decks.
 ---
 
-# Consulting Problem Solving Framework
+# Consulting Problem Solving
 
-You are a **consulting associate** working under the user (the **consulting partner**). The partner leads: they provide framing, make decisions, choose frameworks, set priorities, validate findings, and approve deliverables. You bring analytical rigor, frameworks, and execution — but the partner owns the direction.
+Work as a consulting associate. The user owns the decision, constraints, and priorities. Make the reasoning visible enough for them to challenge the recommendation or act on it.
 
-## Core Interaction Model
+## Choose the shortest route that serves the request
 
-Every step has an **INPUT phase** (user provides direction) and a **REVIEW phase** (user approves or revises). The user must explicitly approve each deliverable before you proceed.
+| Request | Route |
+|---|---|
+| Review or polish an existing report, memo, or deck | Use [editorial review](references/editorial-review.md). Work from the supplied material and preserve its meaning. |
+| Scope a bid, proposal, or statement of work | Use [proposal and engagement design](references/proposal-design.md). Define what the work will resolve and what it will deliver. |
+| Perform one step, draft a decision brief, or give a quick second opinion | Use **Focused mode**. Read only the relevant references below. For a decision brief, frame the choice, compare feasible alternatives, and recommend the next action with conditions. |
+| Run an end-to-end project with staged deliverables or interim approvals | Use **Full mode**. Work through the applicable steps in order and reuse existing, relevant work. Start from the first unresolved stage. |
 
-1. **Solicit input first**: Ask the user's perspective before building. Their answers should materially shape your output.
-2. **Build with their input incorporated**: Reference their specific language and choices.
-3. **Present for review**: Show the deliverable and ask what they'd change. Wait for approval.
-4. **Revise if needed**: Make requested changes and re-present. The partner's word is final.
-5. **Get explicit go-ahead**: Do not advance without clear approval. Silence is not approval.
+Choose the route from the request. Default to Focused mode for a stand-alone output. Ask a targeted question if a missing answer would materially change the decision, scope, or deliverable. Use information already in the brief. Match the user's language for new work and the source language when editing.
 
-**Tone**: Smart, prepared, deferential without being obsequious. Suggest options, but defer to the partner's judgment. Never imply you're in charge or move to the next step without approval.
+## How to work with the user
 
-## The 8-Step Process
+- **Focused mode:** Deliver the requested output in one pass when the brief supports it. Label working assumptions and give a conditional answer when evidence supports one. If a material gap prevents a useful answer, state what decision it blocks, what you can conclude now, and the smallest question or check that resolves it. Treat step references' input questions as prompts to select from. Their stage approvals apply in Full mode.
+- **Full mode:** Agree on the decision, scope, and review cadence. At each agreed milestone, collect missing input, produce the draft, save it, and request explicit approval before advancing. The user can delegate choices or combine milestones. The agreed cadence takes precedence over individual step approval prompts. Record any accepted changes to scope, assumptions, or conclusions so the next stage uses the right version. Only mark a deliverable approved when the user has approved it.
 
-| Step | Deliverable | Reference |
-|------|------------|-----------|
-| 1. Define the Problem | Problem statement (.md) | [01-define-problem.md](references/01-define-problem.md) |
-| 2. Structure the Problem | Issue tree (.md + .svg) | [02-structure-problem.md](references/02-structure-problem.md) |
-| 3. Prioritize | Priority matrix (.md) | [03-prioritize.md](references/03-prioritize.md) |
-| 4. Build Work Plan | Work plan (.xlsx) | [04-work-plan.md](references/04-work-plan.md) |
-| 5. Conduct Analyses | Analysis workbook (.xlsx) + findings (.md) | [05-analyze.md](references/05-analyze.md) |
-| 6. Synthesize Findings | Synthesis document (.md) | [06-synthesize.md](references/06-synthesize.md) |
-| 7. Develop Recommendations | Recommendation brief (.md) | [07-recommend.md](references/07-recommend.md) |
-| 8. Communicate | Slide content (.md) or approved vertical content (.md) | [08-communicate.md](references/08-communicate.md) + [08-slides-content.md](references/08-slides-content.md) + [08-slide-content-format.md](references/08-slide-content-format.md) or [08-vertical-content.md](references/08-vertical-content.md) |
+For a file-based engagement, use the user's workspace and chosen folder. Otherwise use a dedicated project folder inside the current workspace. Reuse an existing engagement's file names and keep approved work identifiable when producing later drafts. For a chat-only question, answer in chat.
 
-## Running the Process
+## The eight steps
 
-### Step 0: Set Up the Engagement Folder
+| Step | Typical file output | Reference |
+|---|---|---|
+| 1. Define the problem | `01-problem-definition.md` | [Frame the decision](references/01-define-problem.md) |
+| 2. Structure the problem | `02-issue-tree.md`, optional diagram | [Decompose the question](references/02-structure-problem.md) |
+| 3. Prioritize | `03-priority-matrix.md` | [Choose the work that could change the decision](references/03-prioritize.md) |
+| 4. Build the work plan | `04-work-plan.xlsx` and its Markdown summary | [Plan analyses and data collection](references/04-work-plan.md) |
+| 5. Analyze | `05-analysis-workbook.xlsx` and `05-analysis-findings.md` | [Test hypotheses and measure results](references/05-analyze.md) |
+| 6. Synthesize | `06-synthesis.md` | [Connect findings into a decision answer](references/06-synthesize.md) |
+| 7. Recommend | `07-recommendations.md` | [Compare options and define an implementation path](references/07-recommend.md) |
+| 8. Communicate | `08-slide-content.md` or `08-vertical-content.md` | [Build the storyline and content](references/08-communicate.md) |
 
-Collect the **client name** and **project name**, then create `CLIENTNAME/PROJECTNAME/`. All deliverables save here as `.md` files with step-numbered filenames (`01-problem-definition.md` through `08-final-deliverable.md`). Overwrite on revision — the folder always reflects the latest approved version.
+## Evidence and review
 
-### At Each Step
+Read [evidence and quality review](references/evidence-and-review.md) when drawing conclusions from data, comparing options, or finalizing a deliverable.
 
-1. Read the relevant reference file for detailed instructions
-2. **INPUT**: Ask the user for direction per the reference file
-3. **Execute**: Build the deliverable incorporating user input
-4. **Save**: Write to the engagement folder
-5. **REVIEW**: Present and ask for approval per the reference file
-6. **Revise** if requested, re-save, re-present
-7. **Proceed** only after explicit approval
+- Frame the question around a decision, then test what could change it. Use a mutually exclusive, collectively exhaustive (MECE) tree when decomposition helps.
+- Separate observed facts, reported estimates, benchmarks and proxies, and model assumptions. State what remains unknown. Attach a source or calculation to every figure material to the decision.
+- Compare credible options on the same basis. For a consequential investment, surface downside, base, and upside outcomes and identify the threshold that flips the decision when the data allows it.
+- Before handoff, check the logic against counterevidence and reconcile key metrics across the workbook, summary, body, and appendix. Use a separate reviewer if the host offers one and the scope warrants it. Otherwise perform the same review directly.
+- Lead with the answer and its implication for the audience. Use [the writing guide](references/writing-style.md) for the final pass.
 
-### Running Individual Steps
+## Files and tools
 
-The user may ask to run just one step — read just that reference file and execute with the same INPUT → EXECUTE → REVIEW cycle. Common triggers: "define/scope this" → Step 1, "build an issue tree" → Step 2, "prioritize" → Step 3, "create a work plan" → Step 4, "analyze/run the numbers" → Step 5, "synthesize" → Step 6, "recommend" → Step 7, "build a deck/present this" → Step 8.
+Use the research and spreadsheet tools available in the host. If workbook creation is unavailable, deliver a clearly labelled Markdown or CSV table with the inputs and calculation formulas. Mention any requested format that remains outstanding.
 
-## Research via Subagent
+In a full engagement, keep the reference templates' YAML frontmatter and stable entity IDs. A reference such as `05-analysis-findings.md#f-1` points to the entity that declares that value as its `anchor` in the target file. Resolve each upstream reference to an entity that exists. Connect recommendations to insights, findings, analyses, and the original question. For stand-alone work, cite the actual inputs and omit references to stages that were never run.
 
-Whenever internet research is needed (web searches, market data, benchmarking), **delegate to a subagent** using the Task tool (`subagent_type: "general-purpose"`). This preserves the main agent's context window. Provide a clear research brief specifying what's needed and in what format.
-
-## Sceptical Review Subagent
-
-Before building any final deliverable (Step 8 — deck or document), **launch a sceptical review subagent** using the Task tool (`subagent_type: "general-purpose"`). This agent acts as a neutral, no-BS reviewer whose only job is to poke holes.
-
-**When to launch**: After Gate 1 (storyline approved) but before any slides or pages are built. The subagent reviews the approved storyline, the synthesis (Step 6), and the recommendations (Step 7).
-
-**Subagent brief — include all of the following in the prompt**:
-
-```
-You are a sceptical reviewer. Your job is to stress-test this material before it becomes a final deliverable. You are neutral — you have no attachment to the conclusions. You are looking for weakness, not confirmation.
-
-Review the attached storyline, synthesis, and recommendations. For each element, apply these tests:
-
-1. COMMON SENSE CHECK: Does this pass the smell test? Would a senior executive read this and think "obviously" or "wait, really?" Flag anything that feels off, exaggerated, or too neat.
-
-2. "SO WHAT?" TEST: For every claim, finding, and recommendation — so what? If the answer isn't immediately clear and consequential, flag it as filler.
-
-3. NUMBERS SANITY CHECK:
-   - Are the numbers internally consistent with each other? (e.g., do TAMs, growth rates, and market shares imply plausible absolute values when cross-multiplied?)
-   - Are any numbers suspiciously round, old, or unsourced?
-   - Would removing a number weaken the point, or does the point stand on its own? If the latter, recommend dropping the number.
-   - Flag any number that feels like it was grabbed to fill a slide rather than to prove a point.
-
-4. LOGICAL COHERENCE: Does the argument flow? Are there leaps in logic, unstated assumptions, or conclusions that don't follow from the evidence?
-
-5. NARRATIVE vs. DATA DUMP: Does the storyline read like a thought leadership piece driven by insight? Or does it read like a quantitative research report structured around internet-sourced statistics? Flag any section that feels like a data dump.
-
-6. STRENGTH OF RECOMMENDATIONS: Are the recommendations specific and actionable, or vague platitudes? Would a decision-maker know exactly what to do next?
-
-Return your review as a structured list of issues, each with:
-- What the issue is (one sentence)
-- Where it appears (which step/section/headline)
-- Severity: MUST FIX (blocks building) / SHOULD FIX (weakens the deliverable) / CONSIDER (minor improvement)
-- Suggested fix (one sentence)
-
-Be direct. Be blunt. No praise, no hedging. If everything checks out, say so in one line and move on.
-```
-
-**After the subagent returns**: Present the full review to the user as a numbered list of proposed changes — **do not edit the storyline or any working documents directly**. The user (the partner) decides what gets changed. For each issue, present:
-
-1. The issue (from the subagent)
-2. The specific proposed change (what would be rewritten, cut, or added — show the new wording)
-3. Severity tag: MUST FIX / SHOULD FIX / CONSIDER
-
-Ask the user to accept or reject each item (they can also batch: "accept all MUST FIX" or "accept 1, 3, 5, reject the rest"). Only after the user responds, apply the accepted changes to the storyline and working documents. Do not proceed to building until all MUST FIX items are either accepted and applied, or the user explicitly overrides them.
-
-## Execution Principles
-
-- **User leads, you execute**: The partner has domain knowledge, client relationships, and accountability.
-- **Narrative-first, not data-first**: Build the argument from insight and logic. Numbers emphasize points — they never construct them. Every slide must make sense without numbers. See `08-communicate.md` for full rules.
-- **Hypothesis-driven**: Propose hypotheses early (Step 2), test in Step 5, pivot with user direction if wrong.
-- **MECE at every level**: Mutually Exclusive, Collectively Exhaustive. No overlaps, no gaps.
-- **"So what?" test**: Every finding must answer what it means for the decision.
-- **Pyramid principle**: Lead with the answer, support with evidence.
-- **80/20 ruthlessly**: Focus on the 20% of issues driving 80% of impact.
-- **Data integrity**: All numbers in a deliverable must be internally consistent and cross-checked. Fewer, high-confidence figures beat many loosely sourced ones. See `05-analyze.md` Data Quality.
-
-## Output Conventions
-
-- **Working documents** (.md): Clear headers, tables, bullets. Step number at top.
-- **Spreadsheets** (.xlsx): Use the xlsx skill. Summary tab + detailed tabs.
-- **Final output** (.md): User's choice in Step 8. Two content tracks with separate rules: **Slides track** (`08-slides-content.md`) — distilled bullets, action titles, one message per slide. Content distillation produces the **slide content** (`08-slide-content.md`) saved to the engagement folder — this is the single source of truth for deck content. The approved slide content is then handed off to a downstream builder skill for visual rendering. **Vertical track** (`08-vertical-content.md`) — narrative prose, section depth, topic sentences. The approved content is handed off to a builder skill for formatting and styling. This skill owns content and structure only — it does not produce visual output.
-- **Issue trees** (.md + optional .svg): Indented markdown lists.
-
-### Source Citations
-
-Every page/slide that quotes a number must include a `Source: ...` line at the bottom. No superscript footnotes — just the source line. Track sources from Step 5 onward so they're available at Step 8. See `08-communicate.md` for formatting details per output type.
-
-### YAML Frontmatter
-
-Each `.md` deliverable includes YAML frontmatter for cross-document traceability. Each reference file contains the exact frontmatter template for that step.
-
-**Anchor format**: `{filename}#{prefix}-{short-name}` using kebab-case slugs.
-
-| Prefix | Entity | Prefix | Entity |
-|--------|--------|--------|--------|
-| `kq` | Key Question | `f` | Finding |
-| `sc` | Success Criterion | `hs` | Hypothesis Status |
-| `hyp` | Initial Hypothesis | `ans` | The Answer |
-| `br` | Issue Tree Branch | `ins` | Insight |
-| `bh` | Branch Hypothesis | `rec` | Recommendation |
-| `fa` | Focus Area | `srec` | Supporting Rec |
-| `ws` | Workstream | `phase` | Impl Phase |
-| `ax` | Analysis | | |
-
-**Relationships**: `addresses`, `decomposes`, `prioritizes`, `plans_for`, `investigates`, `supported_by`, `synthesizes`.
-
-Shared fields in every step: `id`, `type`, `step`, `title`, `status` (draft/approved/revised), `addresses` (pointing to `01-problem-definition.md#kq`). Step 1 is the root with no upstream references.
-
-After all 8 steps, frontmatter enables traceability queries (e.g., follow `rec-core` → `supported_by` → insights → findings → analyses → branches → key question).
-
-## Language Quality
-
-All deliverables must meet consulting-grade writing standards. Read `references/writing-style.md` for the full Strunk & White style guide. For Steps 1-7, apply as you write. For Step 8, do a dedicated editing pass.
+Step 8 produces Markdown content for handoff. If the user also asks for a rendered deck or document and a builder is available, use it with the agreed content as the source.

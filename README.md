@@ -1,82 +1,47 @@
-# Consulting Problem Solving (Codex)
+# Consulting Problem Solving
 
-Short
-This repository contains a consulting problem‑solving skill adapted for Codex: codeable templates, programmatic prompts, and example cases to produce structured analyses and client recommendations.
+An agent skill for turning a business question into a decision, with evidence the reader can check. Use it to test a market-entry case, structure a feasibility study, plan a commercial due diligence, draft a consulting proposal, or review a report or slide deck.
 
-Коротко (RU)
-Репозиторий — набор шаблонов и кейсов для Codex, чтобы автоматически генерировать структурированные выводы по консалтинговым задачам.
+## Get started in Codex
 
-Repository structure
-- examples/      — ready-made cases and input prompts
-- templates/     — prompt templates and JSON output schemas
-- tests/         — deterministic test prompts and expected outputs
-- scripts/       — utilities for running tests and examples
-- CONTRIBUTING.md — contribution guidelines (recommended)
-- LICENSE         — project license (suggested: MIT)
+From the root of the project where you want to use the skill:
 
-Quick start — Codex (curl)
-Replace $OPENAI_API_KEY and <PROMPT> accordingly.
-
-curl https://api.openai.com/v1/completions \
-  -H "Authorization: Bearer $OPENAI_API_KEY" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "model": "code-davinci-002",
-    "prompt": "<PROMPT>",
-    "max_tokens": 400,
-    "temperature": 0.2,
-    "stop": ["###"]
-  }'
-
-Prompt template for Codex (recommended)
-Use a clear instruction, an explicit output schema (prefer JSON), and one or two short examples.
-
-Example prompt (template):
-You are Codex. Given the consulting case below, produce a JSON object with fields:
-- context: short summary
-- facts: bullet list
-- hypotheses: array of hypotheses (1–5)
-- analysis_plan: steps to validate hypotheses
-- recommendations: array of 3 client-ready recommendations (each with rationale)
-- next_steps: 3 actionable next steps
-
-Case:
-{client_name: "<CLIENT>", industry: "<INDUSTRY>", goal: "<GOAL>", constraints: "<CONSTRAINTS>", data: "<KEY_FACTS>"}
-
-Desired output (JSON):
-{
-  "context": "...",
-  "facts": ["..."],
-  "hypotheses": ["..."],
-  "analysis_plan": ["..."],
-  "recommendations": [
-    {"recommendation":"...","rationale":"..."}
-  ],
-  "next_steps": ["..."]
-}
-
-Example minimal invocation (replace placeholders programmatically)
-
-```python
-prompt = TEMPLATE.replace("<CLIENT>", client).replace("<GOAL>", goal)
-# send prompt to OpenAI/Codex completion endpoint
+```sh
+mkdir -p .agents/skills
+git clone https://github.com/vitalylabetsky-dev/consulting-problem-solving.git \
+  .agents/skills/consulting-problem-solving
 ```
 
-Testing + CI
-- Put deterministic test prompts in tests/ and expected JSON outputs in tests/expected/.
-- CI job: call Codex with test prompts and compare parsed JSON to expected (order-insensitive key comparison).
-- Use low temperature (0.0–0.2) for deterministic results.
+Start Codex in that project and mention `$consulting-problem-solving` in your prompt. To use the skill across projects, clone it under `~/.agents/skills/consulting-problem-solving` instead. If you already have a clone, add a symlink to the skill directory. See the [Codex skills documentation](https://developers.openai.com/codex/skills) for discovery and invocation.
 
-Guidelines for adding templates
-- Always provide an explicit schema (JSON) for outputs.
-- Provide 1–2 examples demonstrating edge cases.
-- Keep prompts idempotent and include constraints (token limits, style).
+For another agent, use its skill discovery mechanism or ask it to read [SKILL.md](SKILL.md) and the references that match the task. Keep the `references/` directory next to the skill. The skill consists of Markdown instructions. The host supplies research, workbook, and rendering capabilities.
 
-Contributing
-See CONTRIBUTING.md — include guidelines for prompt formatting, test creation, and how to add new example cases.
+## Try it
 
-License
-Add LICENSE (suggested: MIT).
+Use a specific decision, audience, time horizon, and known constraints if you have them.
 
-Contact
-vitalylabetsky-dev — for questions and suggestions.
+| Goal | Example prompt |
+|---|---|
+| Get a focused decision brief | “Should we lease a second site or validate demand first? Use the attached numbers. Show the threshold that would change your recommendation.” |
+| Run a full engagement | “Assess entry into the mid-market segment. Start with the decision question and scope. Stop for my approval before building the issue tree.” |
+| Draft a consulting proposal | “Draft a three-week commercial due diligence proposal for an investment committee. We have access to management and the data room. Flag exclusions and open pricing inputs.” |
+| Review a deck | “Review these board slides in their original language. Give me paste-ready headline edits and flag any figures that disagree across slides.” |
+
+In **Focused mode**, the agent completes the requested task using the supplied brief and asks only for information that could materially change the output. In **Full mode**, the user approves agreed milestones. You can start from completed analyses or ask for any one step.
+
+## Full engagement outputs
+
+| Step | Output |
+|---|---|
+| Define the problem | Decision question, boundaries, and success criteria |
+| Structure the problem | Issue tree and testable hypotheses |
+| Prioritize | Analysis priorities and rationale |
+| Build the work plan | Analysis, dependencies, and data needs |
+| Analyze | Evidence, calculations, uncertainty, and hypothesis status |
+| Synthesize | Decision answer and the findings that support it |
+| Recommend | Options, trade-offs, and next actions |
+| Communicate | Slide-ready or report-ready content in Markdown |
+
+[SKILL.md](SKILL.md) is the entry point. [Evidence and quality review](references/evidence-and-review.md) explains source grading, scenario testing, and metric reconciliation. The [worked case](examples/second-site-decision.md) shows a decision brief based on a small synthetic dataset.
+
+[MIT License](LICENSE)

@@ -6,42 +6,13 @@ This step has two tracks with **different content rules**:
 - **Slides** *(default)*: Distilled, one-message-per-slide. Read `08-slides-content.md` for content rules. This skill produces the **slide content** — the approved slide content is then handed off to a builder skill (html-slide-deck-editor, pptx, etc.) for visual rendering.
 - **Vertical**: Narrative prose, section depth, longer evidence chains. Read `08-vertical-content.md` for content rules. This skill produces the **approved content** — a builder skill (docx, etc.) handles formatting and styling downstream.
 
-Ask the user which format they want before proceeding (default is HTML slides). Then read **only** the relevant content rules file.
+Use the format requested or suggested by the brief. Ask only if slides versus a written report would materially change the answer. Read the content rules for that track.
 
 ---
 
-## INPUT Phase: Collect Narrative and Structure Preferences
+## Establish audience and format
 
-Use **AskUserQuestion** to collect structured choices in 2 batches (up to 4 questions each).
-
-### Batch 1: Narrative, Title
-
-**Q1 — Narrative Structure** (header: "Narrative", multiSelect: false):
-1. **Answer-First (Pyramid)** — Lead with conclusion, support with arguments, then evidence. Best for: aligned/senior/time-constrained audiences.
-2. **Evidence-First (Build)** — Observations -> pattern -> conclusion. Best for: skeptical audiences, counterintuitive conclusions.
-3. **Narrative Arc (SCR)** — Situation -> Complication -> Resolution. Best for: persuasion, audiences that need to feel the problem first.
-4. **Transformation (Current -> Future -> Bridge)** — As-is -> to-be -> path. Best for: change management, vision-setting.
-5. **Comparative Evaluation (Options -> Criteria -> Rec)** — Alternatives -> evaluation -> selection. Best for: board decisions, vendor selections.
-6. **Sequential / Process (Step-by-Step)** — Temporal/logical order. Best for: implementation plans, project updates.
-
-**Q2 — Title and Subtitle** (header: "Title"): Auto-generate from problem statement, or user enters custom.
-
-### Batch 2: Structure, Page Count, Appendix
-
-**Q3 — Executive Summary** (header: "Exec Summary"): Yes (recommended) / No.
-
-**Q4 — Context & Objectives** (header: "Context"): Yes (recommended) / No.
-
-**Q5 — Content Pages** (header: "Page Count"): Compact (4-6) / Standard (8-12) / Comprehensive (15-20) / Custom. Count excludes title, exec summary, and context slides/pages.
-
-**Q6 — Appendix** (header: "Appendix"): Yes (recommended) / No.
-
-### Follow-up Questions (conversational, after structured choices)
-
-1. **Audience**: Who, what level, what they know
-2. **Key message**: The one thing to remember
-3. **Tone**: Bold/decisive vs. cautious/options-oriented
-4. **Sensitive content**: Anything to frame carefully or put in appendix
+Identify the audience, what it already knows, and the decision or action the content should support. Use the brief's length, format, and sensitivity constraints. Propose a title and the narrative structure that fits the audience. Lead with the answer by default. Use a comparative structure when choosing between options or an evidence-first sequence when a counterintuitive conclusion needs to be established.
 
 ---
 
@@ -58,14 +29,16 @@ Instead of "Situation" -> describe the actual context. Instead of "Complication"
 ## Assembly Order
 
 ```
-1. Title Slide/Page                    <- ALWAYS
-2. Executive Summary                   <- if Q3 = Yes
-3. Context & Objectives                <- if Q4 = Yes
-4. Content Pages (per narrative)       <- count from Q5
-5. Appendix                            <- if Q6 = Yes
+1. Title slide or document title
+2. Executive summary when length or audience warrants it
+3. Context and objectives where needed to frame the decision
+4. Main argument, evidence, and decision or next steps
+5. Appendix for supporting detail worth retaining
 ```
 
-### Frontmatter Template
+### Frontmatter for the vertical document in Full mode
+
+Save the vertical content as `08-vertical-content.md`. For slides, follow the [slide-content format](08-slide-content-format.md) and keep sourcing in its Source fields.
 
 ```yaml
 ---
@@ -79,7 +52,7 @@ presents:
   - "07-recommendations.md#rec-core"
   - "06-synthesis.md#ans"
 narrative_structure: answer-first  # answer-first | evidence-first | narrative-arc | transformation | comparative | sequential
-format: slides  # slides (html-slide-deck-editor, default) | vertical
+format: vertical
 page_count: 0
 ---
 ```
@@ -180,39 +153,12 @@ Title page -> [Exec summary] -> [Context] -> Approach Overview -> Phase 1 (detai
 
 ---
 
-## REVIEW Phase: Content Gates
+## Build and review the content
 
-### Slides Track
-
-```
-Gate 1 — Storyline:         Present headline sequence and structure. Get approval.
-Gate 2 — Sceptical Review:  Launch sceptical review subagent (see SKILL.md). Present proposed
-                             changes to user — user accepts/rejects each. Apply accepted changes.
-                             READ 08-slides-content.md for content distillation rules.
-Gate 2b — Slide Content:    Distill all content per 08-slides-content.md rules.
-                             Save to {engagement_folder}/08-slide-content.md.
-                             FORMAT: see references/08-slide-content-format.md.
-                             Present the slide content to the user for review.
-                             Revise until explicit approval.
-                             THIS SKILL STOPS HERE. The approved slide content is handed off
-                             to a builder skill (html-slide-deck-editor, pptx, etc.)
-                             for visual rendering. Visual style, brand, and theme
-                             are collected by the builder, not by this skill.
-```
-
-**Sequence is mandatory.** Do not skip gates. Do not read 08-slides-content.md until Gate 1 passes. Do not distill content (Gate 2b) until Gate 2 passes.
-
-### Vertical Track
-
-```
-Gate 1 — Storyline:       Present section outline and key messages. Get approval.
-Gate 2 — Sceptical Review: Launch sceptical review subagent (see SKILL.md). Present proposed
-                            changes to user — user accepts/rejects each. Apply accepted changes.
-                            READ 08-vertical-content.md for prose and section rules.
-                            THIS SKILL STOPS HERE. The approved content is handed off
-                            to a builder skill (docx, etc.) for formatting and styling.
-                            Visual style, brand, and theme are collected by the builder.
-```
+1. Outline the storyline as a sequence of headlines or section takeaways. Check that they tell the whole argument when read in order.
+2. Challenge the storyline using [evidence and quality review](evidence-and-review.md). Surface claims that lack support, contradictory metrics, and material caveats. In Full mode, agree on changes to the recommendation or agreed assumptions at the review milestone.
+3. Draft `08-slide-content.md` using the [slide rules](08-slides-content.md) and [format](08-slide-content-format.md), or draft `08-vertical-content.md` using the [report rules](08-vertical-content.md). Keep decisive conditions, the evidence locators, and the requested action in the narrative.
+4. Reconcile figures against the working analysis and review the content with the user at the cadence agreed for Full mode. In Focused mode, deliver the requested content directly after checking it. Mark what remains unverified.
 
 ---
 
@@ -229,5 +175,4 @@ Before presenting, run all prose through editing per `references/writing-style.m
 - **Building around numbers**: Numbers emphasize points, not construct them. If a slide/section is meaningless without its numbers, rewrite around the insight
 - **Flabby prose**: Apply Strunk & White ruthlessly
 - **Exposing framework scaffolding**: Never use literal framework labels as titles/headers
-- **Skipping gates**: All gates must complete in sequence before building starts
-- **Using slide rules for documents or vice versa**: Each track has its own content file — read and follow the right one
+- **Losing a condition during editing**: Keep qualifications that would change the decision
